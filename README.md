@@ -2,8 +2,7 @@
 
 ## Sobre este projecto
 
-Receitas de família do conflito-2, em construção.
-
+Receitas de família do main, em construção.
 ## Receitas
 
 - Bolo de chocolate
