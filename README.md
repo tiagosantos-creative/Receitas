@@ -2,7 +2,7 @@
 
 ## Sobre este projecto
 
-Repositório de estudo da UFCD UC00617, Utilizar serviços Git e GitHub (EISNT, Nível 5). Serve para praticar conflitos, branches e pull requests.
+Receitas de família do conflito-2, em construção.
 
 ## Receitas
 
