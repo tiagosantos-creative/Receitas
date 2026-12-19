@@ -10,6 +10,6 @@
 
 ## Preparação
 
-1. Bater os ovos e juntar a farinha.
-2. Derreter o chocolate e misturar na massa.
+1. Bater os ovos com o açúcar e juntar a farinha.
+2. Derreter o chocolate com a manteiga e misturar na massa.
 3. Levar ao forno a 180 °C durante 30 minutos.
