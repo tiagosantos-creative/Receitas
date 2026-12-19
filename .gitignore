@@ -1,0 +1,25 @@
+# Ficheiros temporários e rascunhos
+*.tmp
+rascunhos/
+
+# Materiais dos formadores e documentos (não versionar)
+*.pdf
+*.rar
+*.zip
+*.docx
+*.pptx
+
+# Ficheiros do Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Ficheiros do macOS
+.DS_Store
+
+# Editores
+.vscode/
+*.swp
+*~
